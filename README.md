@@ -17,7 +17,7 @@ All plugins in this collection are in beta. The Windows build is the main releas
 - Dual oscillators with continuous WAVE morphing (triangle through sawtooth and square to narrow pulse), OSC 2 FREQ, and hard SYNC.
 - Mixer with OVERLOAD drive, 1-to-4-pole ladder filter, per-voice 12 dB/oct Butterworth high-pass filter (20 Hz to 4 kHz), filter and volume envelopes, glide, 6-source modulation section, and arpeggiator.
 - MONO mode like the hardware unit, or POLY mode from 4 to 24 voices in steps of 4, plus variable unison (2 to 24 voices) in OFF, MONO, and POLY modes with detune and stereo spread.
-- Two-page panel: FRONT mirrors the Slim Phatty hardware face with four shared LED-ring encoders and a 16x2 LCD; EDIT gives every parameter its own control and readout. Both pages share a Moog Little Phatty Stage II-inspired 37-key onscreen keyboard (C2-C5) with amber-backlit spring-return PITCH and latching MOD wheels.
+- Two-page panel: FRONT mirrors the Slim Phatty hardware face with four shared LED-ring encoders and a 16x2 LCD; EDIT gives every parameter its own control and readout. Both pages share a 37-key onscreen keyboard (C2-C5) with amber-backlit spring-return PITCH and latching MOD wheels.
 - Pre-loaded with Alan Marcero's 100-patch Slim Phatty factory bank (OS 3.12), plus `.syx` import/export, MIDI PORTS for direct hardware SysEx transfers in any format, OS 3.1 14-bit MIDI CC support, and right-click Lock Param and CC mapping.
 
 ## Screenshots

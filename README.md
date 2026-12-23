@@ -1,8 +1,6 @@
 # OpenAM-SP
 
-Clean-room synthesizer plugin modeled on the Moog Slim Phatty, pre-loaded with Alan Marcero's 100-patch Slim Phatty bank. No proprietary firmware or ROM files are required, and the plugin reads and writes native Slim Phatty SysEx dumps.
-
-Unofficial project: not made, endorsed, or supported by Moog Music.
+Clean-room synthesizer plugin modeled on the Slim Phatty, pre-loaded with Alan Marcero's 100-patch Slim Phatty bank. No proprietary firmware or ROM files are required, and the plugin reads and writes native Slim Phatty SysEx dumps.
 
 ![OpenAM-SP front panel](docs/screenshots/preview.png)
 
@@ -16,7 +14,7 @@ All plugins in this collection are in beta. The Windows build is the main releas
 
 - Dual oscillators with continuous WAVE morphing (triangle through sawtooth and square to narrow pulse), OSC 2 FREQ, and hard SYNC.
 - Mixer with OVERLOAD drive, 1-to-4-pole ladder filter, per-voice 12 dB/oct Butterworth high-pass filter (20 Hz to 4 kHz), filter and volume envelopes, glide, 6-source modulation section, and arpeggiator.
-- MONO mode like the hardware unit, or POLY mode from 4 to 24 voices in steps of 4, plus variable unison (2 to 24 voices) in OFF, MONO, and POLY modes with detune, stereo spread, and selectable Classic or Analog (`Analog 60%` / `Analog full detune`) Unison Models in Extended Settings.
+- MONO mode like the hardware unit, or POLY mode from 4 to 24 voices in steps of 4, plus variable unison (2 to 24 voices) in OFF, MONO, and POLY modes with front-panel `ANALOG` button/readout, detune, stereo spread, and `Analog (60% detune)` default Unison Model (`Analog 60%` / `Analog Full` / `Classic` plus right-click `Body` & `Vintage` presets).
 - Two-page panel: FRONT mirrors the Slim Phatty hardware face with four shared LED-ring encoders and a 16x2 LCD; EDIT gives every parameter its own control and readout. Both pages share a 37-key onscreen keyboard (C2-C5) with amber-backlit spring-return PITCH and latching MOD wheels.
 - Pre-loaded with Alan Marcero's 100-patch Slim Phatty factory bank (OS 3.12), plus `.syx` import/export, MIDI PORTS for direct hardware SysEx transfers in any format, OS 3.1 14-bit MIDI CC support, and right-click Lock Param and CC mapping.
 
@@ -44,4 +42,4 @@ User `.syx` patches are read from `Documents/OpenAM-SP/Patches`, and exported ba
 
 ## License and notice
 
-Released under the Mozilla Public License 2.0 (MPL-2.0), continuing from KONSEQUENT 73. Bundled UI fonts (`Fira Sans` and `Jost`) use the SIL Open Font License 1.1. Moog and Slim Phatty are trademarks of Moog Music Inc. and are used only for factual reference.
+Released under the Mozilla Public License 2.0 (MPL-2.0), continuing from KONSEQUENT 73. Bundled UI fonts (`Fira Sans` and `Jost`) use the SIL Open Font License 1.1.
